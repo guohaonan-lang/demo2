@@ -15,7 +15,7 @@ import androidx.recyclerview.widget.RecyclerView
 import com.example.taskclock.R
 import com.example.taskclock.adapter.Fragment1Adapter
 import com.example.taskclock.model.Task
-import com.example.taskclock.viewmodel.Fragment1_ViewModel
+import com.example.taskclock.viewmodel.Fragment1ViewModel
 
 class Fragment1 : Fragment() {
     private lateinit var recyclerView: RecyclerView
@@ -25,7 +25,7 @@ class Fragment1 : Fragment() {
         fun newInstance() = Fragment1()
     }
 
-    private val viewModel: Fragment1_ViewModel by viewModels()
+    private val viewModel: Fragment1ViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

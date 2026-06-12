@@ -7,7 +7,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import com.example.taskclock.R
-import com.example.taskclock.viewmodel.Fragment2_ViewModel
+import com.example.taskclock.viewmodel.Fragment2ViewModel
 
 class Fragment2 : Fragment() {
 
@@ -15,7 +15,7 @@ class Fragment2 : Fragment() {
         fun newInstance() = Fragment2()
     }
 
-    private val viewModel: Fragment2_ViewModel by viewModels()
+    private val viewModel: Fragment2ViewModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

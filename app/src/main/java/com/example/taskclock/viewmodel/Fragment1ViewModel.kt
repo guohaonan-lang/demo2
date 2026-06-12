@@ -5,7 +5,7 @@ import com.example.taskclock.db.TaskDao
 import com.example.taskclock.model.Task
 import kotlinx.coroutines.flow.Flow
 
-class Fragment1_ViewModel(private val taskDao: TaskDao) : ViewModel() {
+class Fragment1ViewModel(private val taskDao: TaskDao) : ViewModel() {
 
     val task: Flow<List<Task>> = taskDao.getAllTask()
 
